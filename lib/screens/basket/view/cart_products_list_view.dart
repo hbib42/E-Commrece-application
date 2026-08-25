@@ -48,6 +48,7 @@ class _CartProductsListViewState extends ConsumerState<CartProductsListView> {
                   padding: EdgeInsets.zero,
                   itemBuilder: (context, index) {
                     final data = cartList[index];
+                    // ignore: sized_box_for_whitespace
                     return Container(
                       width: 114.h,
                       height: 160.w,

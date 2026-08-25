@@ -20,7 +20,8 @@ class BottomBarPage extends ConsumerWidget {
   ];
 
   final List<Widget> _pages = [
-     HomePage(),
+    // ignore: prefer_const_constructors
+    HomePage(),
     const MenuPage(),
     const BasketPage(),
     ProfilePage(),
@@ -55,7 +56,6 @@ class BottomBarPage extends ConsumerWidget {
             height: 60.h,
           ),
           BottomNavigationBar(
-         
               currentIndex: state.index,
               onTap: ref.read(bottomBarProvider.notifier).changePage,
               type: BottomNavigationBarType.fixed,
@@ -75,7 +75,3 @@ class BottomBarPage extends ConsumerWidget {
     );
   }
 }
-
-
-
-

@@ -138,6 +138,7 @@ class _$_UserInformationModel implements _UserInformationModel {
   }
 
   @override
+  // ignore: non_nullable_equals_parameter
   bool operator ==(dynamic other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&

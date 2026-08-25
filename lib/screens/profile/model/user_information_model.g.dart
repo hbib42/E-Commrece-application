@@ -6,6 +6,7 @@ part of 'user_information_model.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
+// ignore: non_constant_identifier_names
 _$_UserInformationModel _$$_UserInformationModelFromJson(
         Map<String, dynamic> json) =>
     _$_UserInformationModel(
@@ -14,6 +15,7 @@ _$_UserInformationModel _$$_UserInformationModelFromJson(
       email: json['email'] as String?,
     );
 
+// ignore: non_constant_identifier_names
 Map<String, dynamic> _$$_UserInformationModelToJson(
         _$_UserInformationModel instance) =>
     <String, dynamic>{

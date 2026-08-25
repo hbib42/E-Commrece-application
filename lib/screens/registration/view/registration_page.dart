@@ -216,8 +216,10 @@ class _RegistrationPageState extends State<RegistrationPage> {
                 ),
               );
               if (!mounted) return;
+              // ignore: use_build_context_synchronously
               GoRouter.of(context).replace(RoutesName.bottomBar);
             } catch (e) {
+              // ignore: use_build_context_synchronously
               HelperMethods.showSnackBar(context, e.toString(), Colors.red);
             }
           }

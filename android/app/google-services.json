@@ -1,36 +1,26 @@
 {
   "project_info": {
-    "project_number": "424106869031",
-    "project_id": "flutter-shopping-applica-147aa",
-    "storage_bucket": "flutter-shopping-applica-147aa.appspot.com"
+    "project_number": "1066716140156",
+    "project_id": "flutter-shopping-hbib-90c15",
+    "storage_bucket": "flutter-shopping-hbib-90c15.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:424106869031:android:58377d6a5a73868f9da902",
+        "mobilesdk_app_id": "1:1066716140156:android:cacf7def7268c7f025aff9",
         "android_client_info": {
           "package_name": "com.elsenhuseynov.flutter_shopping_application"
         }
       },
-      "oauth_client": [
-        {
-          "client_id": "424106869031-ffrjvj7dck8mtk95k5qg7jhugp4p13p5.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
+      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDANJRIgaKzao9oSqDuSHR8rShtyEJbH7I"
+          "current_key": "AIzaSyC8o1vXcYkmIRAKK1u2DQ6be5BEFpQ4OHw"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "424106869031-ffrjvj7dck8mtk95k5qg7jhugp4p13p5.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
+          "other_platform_oauth_client": []
         }
       }
     }

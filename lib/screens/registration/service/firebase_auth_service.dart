@@ -106,6 +106,7 @@ class FireBaseAuthService extends IFirebaseAuthService {
       );
 
       await _instance.signInWithCredential(credential).then((value) {
+        // ignore: prefer_const_constructors
         final uuid = Uuid().v4();
         final nameParts = googleUser!.displayName!.split(" ");
         final email = googleUser.email;

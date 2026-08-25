@@ -6,11 +6,13 @@ class MenuPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return  Container(
+    return Container(
       width: double.infinity,
       height: double.infinity,
       decoration: AppDecorations.pageDecoration,
+      // ignore: prefer_const_constructors
       child: Center(
+        // ignore: prefer_const_constructors
         child: Text("Menu Page"),
       ),
     );

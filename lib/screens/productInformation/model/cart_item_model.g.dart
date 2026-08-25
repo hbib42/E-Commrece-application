@@ -6,6 +6,7 @@ part of 'cart_item_model.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
+// ignore: non_constant_identifier_names
 _$_CartItemModel _$$_CartItemModelFromJson(Map<String, dynamic> json) =>
     _$_CartItemModel(
       totalPrice: json['totalPrice'] as String,
@@ -19,6 +20,7 @@ _$_CartItemModel _$$_CartItemModelFromJson(Map<String, dynamic> json) =>
       imageUrl: json['imageUrl'] as String,
     );
 
+// ignore: non_constant_identifier_names
 Map<String, dynamic> _$$_CartItemModelToJson(_$_CartItemModel instance) =>
     <String, dynamic>{
       'totalPrice': instance.totalPrice,

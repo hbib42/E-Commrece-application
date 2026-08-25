@@ -6,6 +6,7 @@ part of 'stored_product_model.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
+// ignore: non_constant_identifier_names
 _$_StoredProductModel _$$_StoredProductModelFromJson(
         Map<String, dynamic> json) =>
     _$_StoredProductModel(
@@ -21,6 +22,7 @@ _$_StoredProductModel _$$_StoredProductModelFromJson(
       imageUrl: json['imageUrl'] as String?,
     );
 
+// ignore: non_constant_identifier_names
 Map<String, dynamic> _$$_StoredProductModelToJson(
         _$_StoredProductModel instance) =>
     <String, dynamic>{

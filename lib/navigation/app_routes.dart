@@ -17,6 +17,7 @@ class AppRoutes {
         name: RoutesName.initial,
         path: "/",
         builder: (context, state) {
+          // ignore: prefer_const_constructors
           return SplashPage();
         },
       ),

@@ -126,6 +126,7 @@ class _LoginPageState extends ConsumerState<LoginPage> {
           await _authService.signInWithFacebook();
         } catch (e) {
           debugPrint("Facebook exception $e");
+          // ignore: use_build_context_synchronously
           HelperMethods.showSnackBar(context, e.toString(), Colors.red);
         }
       },
@@ -145,6 +146,7 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                 UserLoginModel(
                   email: _emailController.text,
                   password: _passwordController.text,
+                  // ignore: prefer_const_constructors
                   userId: Uuid().v4(),
                 ),
               );

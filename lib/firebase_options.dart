@@ -17,29 +17,17 @@ import 'package:flutter/foundation.dart'
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
-      throw UnsupportedError(
-        'DefaultFirebaseOptions have not been configured for web - '
-        'you can reconfigure this by running the FlutterFire CLI again.',
-      );
+      return web;
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return ios;
       case TargetPlatform.macOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for macos - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return macos;
       case TargetPlatform.windows:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -53,10 +41,49 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDANJRIgaKzao9oSqDuSHR8rShtyEJbH7I',
-    appId: '1:424106869031:android:58377d6a5a73868f9da902',
-    messagingSenderId: '424106869031',
-    projectId: 'flutter-shopping-applica-147aa',
-    storageBucket: 'flutter-shopping-applica-147aa.appspot.com',
+    apiKey: 'AIzaSyC8o1vXcYkmIRAKK1u2DQ6be5BEFpQ4OHw',
+    appId: '1:1066716140156:android:cacf7def7268c7f025aff9',
+    messagingSenderId: '1066716140156',
+    projectId: 'flutter-shopping-hbib-90c15',
+    storageBucket: 'flutter-shopping-hbib-90c15.firebasestorage.app',
   );
+
+  static const FirebaseOptions web = FirebaseOptions(
+    apiKey: 'AIzaSyCO3ijC5W2WRlS9GMQnqpsuIlKjqYtGmaE',
+    appId: '1:1066716140156:web:0c873b5d69e25a4825aff9',
+    messagingSenderId: '1066716140156',
+    projectId: 'flutter-shopping-hbib-90c15',
+    authDomain: 'flutter-shopping-hbib-90c15.firebaseapp.com',
+    storageBucket: 'flutter-shopping-hbib-90c15.firebasestorage.app',
+    measurementId: 'G-718K57CJJR',
+  );
+
+  static const FirebaseOptions macos = FirebaseOptions(
+    apiKey: 'AIzaSyDgX5U8JDgZ6oMWnFvGxw0BB8eOUL47Ix8',
+    appId: '1:1066716140156:ios:df2f8f1154cffa8825aff9',
+    messagingSenderId: '1066716140156',
+    projectId: 'flutter-shopping-hbib-90c15',
+    storageBucket: 'flutter-shopping-hbib-90c15.firebasestorage.app',
+    iosBundleId: 'com.elsenhuseynov.flutterShoppingApplication',
+  );
+
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyDgX5U8JDgZ6oMWnFvGxw0BB8eOUL47Ix8',
+    appId: '1:1066716140156:ios:df2f8f1154cffa8825aff9',
+    messagingSenderId: '1066716140156',
+    projectId: 'flutter-shopping-hbib-90c15',
+    storageBucket: 'flutter-shopping-hbib-90c15.firebasestorage.app',
+    iosBundleId: 'com.elsenhuseynov.flutterShoppingApplication',
+  );
+
+  static const FirebaseOptions windows = FirebaseOptions(
+    apiKey: 'AIzaSyCO3ijC5W2WRlS9GMQnqpsuIlKjqYtGmaE',
+    appId: '1:1066716140156:web:0246c807b0dd3a9725aff9',
+    messagingSenderId: '1066716140156',
+    projectId: 'flutter-shopping-hbib-90c15',
+    authDomain: 'flutter-shopping-hbib-90c15.firebaseapp.com',
+    storageBucket: 'flutter-shopping-hbib-90c15.firebasestorage.app',
+    measurementId: 'G-1SY0C4BLHB',
+  );
+
 }

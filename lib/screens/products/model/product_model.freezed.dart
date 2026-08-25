@@ -221,6 +221,7 @@ class _$_ProductModel implements _ProductModel {
   }
 
   @override
+  // ignore: non_nullable_equals_parameter
   bool operator ==(dynamic other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&

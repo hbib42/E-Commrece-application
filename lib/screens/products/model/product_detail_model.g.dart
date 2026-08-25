@@ -6,6 +6,7 @@ part of 'product_detail_model.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
+// ignore: non_constant_identifier_names
 _$_ProductDetailModel _$$_ProductDetailModelFromJson(
         Map<String, dynamic> json) =>
     _$_ProductDetailModel(
@@ -15,6 +16,7 @@ _$_ProductDetailModel _$$_ProductDetailModelFromJson(
       quantity: json['quantity'] as int,
     );
 
+// ignore: non_constant_identifier_names
 Map<String, dynamic> _$$_ProductDetailModelToJson(
         _$_ProductDetailModel instance) =>
     <String, dynamic>{

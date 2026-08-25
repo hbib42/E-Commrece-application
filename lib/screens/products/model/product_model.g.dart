@@ -6,6 +6,7 @@ part of 'product_model.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
+// ignore: non_constant_identifier_names
 _$_ProductModel _$$_ProductModelFromJson(Map<String, dynamic> json) =>
     _$_ProductModel(
       uuid: json['uuid'] as String?,
@@ -19,6 +20,7 @@ _$_ProductModel _$$_ProductModelFromJson(Map<String, dynamic> json) =>
       description: json['description'] as String?,
     );
 
+// ignore: non_constant_identifier_names
 Map<String, dynamic> _$$_ProductModelToJson(_$_ProductModel instance) =>
     <String, dynamic>{
       'uuid': instance.uuid,
